@@ -2,3 +2,4 @@ Hello Git!
 This is my first Git practice project.
 I am learning version control.
 This change belongs to the feature branch.
+This line was added directly on GitHub.
